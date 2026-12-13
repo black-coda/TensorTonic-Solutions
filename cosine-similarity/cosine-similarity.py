@@ -10,9 +10,7 @@ def cosine_similarity(a: list, b: list) -> float:
     return dot_product(a, b) / den
 
 def euclidean_norm(params: list) -> float:
-    params = np.asarray(params)
-    return np.sqrt(np.sum(np.pow(params, 2)))
+    return np.sqrt(np.sum(np.pow(np.asarray(params), 2)))
 
 def dot_product(a: list, b: list) -> float:
-    a, b = np.asarray(a), np.asarray(b)
-    return a @ b       
+    return np.asarray(a) @ np.asarray(b)
