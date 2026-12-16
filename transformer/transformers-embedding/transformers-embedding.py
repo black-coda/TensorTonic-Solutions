@@ -12,5 +12,4 @@ def embed_tokens(embedding: nn.Embedding, tokens: torch.Tensor, d_model: int) ->
     """
     Returns scaled token embeddings.
     """
-    lookup = embedding(tokens)
-    return lookup * math.sqrt(d_model)
+    return embedding(tokens) * math.sqrt(d_model)
